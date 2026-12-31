@@ -1,0 +1,1621 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFAA للعطور | عالم العطور التركيب والزيتية الفاخرة</title>
+    <!-- استدعاء خطوط عربية أنيقة: Tajawal و Amiri للشعارات الكلاسيكية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                        serifLogo: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        safaaBlack: '#141414',
+                        safaaCharcoal: '#222222',
+                        safaaCream: '#F9F8F6',
+                        safaaPearl: '#FFFFFF',
+                        safaaGold: '#C5A059',
+                        safaaGoldLight: '#E5D1A4',
+                        safaaAccent: '#B91C1C',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تخصيصات جمالية ناعمة ومريحة للعين */
+        body {
+            background-color: #F9F8F6;
+            color: #141414;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* خلفية رخامية خفيفة مستوحاة من ملصق الشعار */
+        .marble-bg {
+            background: radial-gradient(circle at 15% 20%, rgba(197, 160, 89, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 85% 80%, rgba(20, 20, 20, 0.04) 0%, transparent 50%),
+                        #F9F8F6;
+        }
+
+        /* حركة تحويم لطيفة لقنينة العطر */
+        .perfume-card {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .perfume-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px -10px rgba(20, 20, 20, 0.12), 0 0 0 1px rgba(197, 160, 89, 0.4);
+        }
+        .perfume-card:hover .bottle-svg {
+            transform: scale(1.05);
+        }
+        .bottle-svg {
+            transition: transform 0.4s ease;
+        }
+
+        /* شريط التمرير المخصص */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1EFEA;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A6823C;
+        }
+
+        /* تأثير ظهور النافذة المنبثقة */
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.95) translateY(15px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-animate {
+            animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="marble-bg font-sans antialiased selection:bg-safaaGold selection:text-white">
+
+    <!-- ==================== الشريط العلوي ومعلومات المحل (Header) ==================== -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                
+                <!-- الشعار الدائري المطابق لهوية SAFAA -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white border-2 border-safaaBlack shadow-md flex flex-col items-center justify-center overflow-hidden group-hover:border-safaaGold transition-colors">
+                        <!-- زخرفة غصن صغيرة أعلى حرف S كما في الشعار -->
+                        <svg class="w-12 h-12" viewBox="0 0 100 100">
+                            <text x="50" y="66" text-anchor="middle" font-family="Amiri, serif" font-weight="bold" font-size="68" fill="#141414">S</text>
+                            <!-- لمسة ورق الشجر على يسار الحرف -->
+                            <path d="M28 28 Q35 22 40 30 Q33 34 28 28 Z" fill="#444"/>
+                            <path d="M24 36 Q32 32 36 38 Q29 41 24 36 Z" fill="#555"/>
+                            <path d="M32 22 Q39 18 42 25 Q36 27 32 22 Z" fill="#666"/>
+                            <text x="50" y="88" text-anchor="middle" font-family="serif" font-weight="bold" font-size="14" letter-spacing="1.5" fill="#141414">SAFAA</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h1 class="text-xl sm:text-2xl font-extrabold tracking-wide text-safaaBlack">SAFAA <span class="text-safaaGold font-bold">للعطور</span></h1>
+                        </div>
+                        <p class="text-xs sm:text-sm text-stone-600 flex items-center gap-1 mt-0.5">
+                            <i class="fa-solid fa-location-dot text-red-600"></i>
+                            <span>كربلاء - شارع الجمهورية مقابل مجمع الكوثر</span>
+                        </p>
+                    </div>
+                </a>
+
+                <!-- أزرار التواصل السريع -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="https://wa.me/9647722258942" target="_blank" rel="noopener noreferrer" 
+                       class="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-3.5 py-2.5 rounded-full shadow-sm transition transform hover:scale-105">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span dir="ltr">07722258942</span>
+                    </a>
+                    
+                    <a href="https://instagram.com/s.993.a" target="_blank" rel="noopener noreferrer" title="إنستغرام: s.993.a"
+                       class="w-10 h-10 rounded-full bg-stone-100 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-pink-500 hover:to-purple-600 hover:text-white text-stone-700 flex items-center justify-center transition shadow-sm border border-stone-200">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+
+                    <a href="#footer-contact" title="فيسبوك: SAFAA"
+                       class="w-10 h-10 rounded-full bg-stone-100 hover:bg-blue-600 hover:text-white text-stone-700 flex items-center justify-center transition shadow-sm border border-stone-200">
+                        <i class="fa-brands fa-facebook-f text-base"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== القسم الترحيبي والبحث الذكي (Hero & Smart Search) ==================== -->
+    <section class="relative pt-8 pb-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-safaaBlack text-white rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden border border-stone-800">
+            <!-- دوائر إضاءة ذهبية خفيفة في الخلفية -->
+            <div class="absolute -top-24 -left-24 w-72 h-72 bg-safaaGold/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -right-24 w-72 h-72 bg-safaaGold/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-3xl mx-auto text-center">
+                <span class="inline-block px-4 py-1 rounded-full bg-safaaGold/20 border border-safaaGold/40 text-safaaGoldLight text-xs sm:text-sm font-medium mb-4">
+                    ✨ تشكيلة عطور زيتية وتركيب عالية الثبات والفوحان
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
+                    اكتشف عطرك المفضل حسب <span class="text-safaaGold">رقمه أو مكوناته</span>
+                </h2>
+                <p class="text-stone-300 text-sm sm:text-base mb-7 leading-relaxed">
+                    تصفح رفوف محل <strong>SAFAA</strong> المرتبة بالأرقام من 1 إلى 55، اضغط على أي قنينة لمعرفة هرمها العطري ومواصفاتها، أو استخدم المساعد الذكي ليرشح لك العطر الأنسب لذوقك.
+                </p>
+
+                <!-- شريط البحث الفوري -->
+                <div class="relative max-w-2xl mx-auto">
+                    <div class="flex items-center bg-white rounded-2xl p-1.5 shadow-xl focus-within:ring-2 focus-within:ring-safaaGold">
+                        <span class="pr-4 pl-2 text-stone-400">
+                            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+                        </span>
+                        <input type="text" id="searchInput" 
+                               placeholder="ابحث برقم العطر (مثلاً 20)، اسمه (وان مليون، خمرة)، أو مكوناته (عود، فانيليا، منعش)..." 
+                               class="w-full py-3 px-2 text-safaaBlack placeholder-stone-400 text-sm sm:text-base focus:outline-none bg-transparent">
+                        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden px-3 py-2 text-stone-400 hover:text-red-500 transition" title="مسح البحث">
+                            <i class="fa-solid fa-xmark text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- أزرار التبديل بين الكتالوج الكامل ومساعد اختيار العطر -->
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="toggleSmartAdvisor()" id="advisorToggleBtn"
+                            class="flex items-center gap-2 bg-safaaGold hover:bg-amber-600 text-safaaBlack font-bold px-5 py-2.5 rounded-xl shadow-lg transition transform hover:scale-105 text-sm sm:text-base">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>محتار؟ جرب مرشّح العطور الذكي</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ==================== قسم مرشح العطور الذكي (Smart Advisor Panel) ==================== -->
+            <div id="smartAdvisorPanel" class="hidden mt-8 pt-7 border-t border-stone-800 relative z-10 animate-fadeIn">
+                <div class="bg-stone-900/90 border border-stone-700/80 rounded-2xl p-5 sm:p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg sm:text-xl font-bold text-safaaGold flex items-center gap-2">
+                            <i class="fa-solid fa-sparkles"></i>
+                            <span>أخبرنا بالمواصفات التي ببالك وسنرشح لك الأنسب:</span>
+                        </h3>
+                        <button onclick="toggleSmartAdvisor()" class="text-stone-400 hover:text-white text-sm">
+                            <i class="fa-solid fa-chevron-up"></i> إخفاء
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5">
+                        <!-- الاختيار 1: الفئة -->
+                        <div>
+                            <label class="block text-xs text-stone-400 mb-1.5 font-medium">1. لمن العطر؟</label>
+                            <select id="advGender" class="w-full bg-stone-800 border border-stone-700 text-white rounded-xl px-3.5 py-2.5 text-sm focus:border-safaaGold focus:outline-none">
+                                <option value="all">الكل (رجالي / نسائي / للجنسين)</option>
+                                <option value="رجالي">رجالي</option>
+                                <option value="نسائي">نسائي</option>
+                                <option value="للجنسين">للجنسين (مشترك)</option>
+                            </select>
+                        </div>
+
+                        <!-- الاختيار 2: الطابع العطري -->
+                        <div>
+                            <label class="block text-xs text-stone-400 mb-1.5 font-medium">2. ما هو الطابع والمكونات المفضلة؟</label>
+                            <select id="advVibe" class="w-full bg-stone-800 border border-stone-700 text-white rounded-xl px-3.5 py-2.5 text-sm focus:border-safaaGold focus:outline-none">
+                                <option value="any">أي طابع عطري</option>
+                                <option value="fresh">منعش، حمضيات، مائي، نظافة</option>
+                                <option value="oriental">شرقي، عود، عنبر، بخور ومخلطات</option>
+                                <option value="sweet">سويت، فانيليا، فواكه، دافئ وجذاب</option>
+                                <option value="woody">خشبي، رسمي، فخم وثقيل</option>
+                                <option value="floral">زهري، ناعم، رومانسي</option>
+                            </select>
+                        </div>
+
+                        <!-- الاختيار 3: المناسبة -->
+                        <div>
+                            <label class="block text-xs text-stone-400 mb-1.5 font-medium">3. متى ستستخدم العطر؟</label>
+                            <select id="advOccasion" class="w-full bg-stone-800 border border-stone-700 text-white rounded-xl px-3.5 py-2.5 text-sm focus:border-safaaGold focus:outline-none">
+                                <option value="any">كل الأوقات</option>
+                                <option value="يومي">يومي / صباحي / دوام وصيف</option>
+                                <option value="مسائي">سهرات / مناسبات / شتاء</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <button onclick="runSmartRecommendation()" class="bg-safaaGold hover:bg-amber-500 text-safaaBlack font-extrabold px-6 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>اعرض العطور المرشحة لي</span>
+                        </button>
+                        <button onclick="resetAllFilters()" class="text-xs text-stone-400 hover:text-white underline">
+                            إعادة عرض جميع العطور (1 - 55)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== أزرار الفلترة السريعة وعداد النتائج ==================== -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-stone-200/80 shadow-sm">
+            <!-- تصنيفات سريعة -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 no-scrollbar" id="categoryTabs">
+                <button onclick="filterByCategory('all', this)" class="cat-btn active bg-safaaBlack text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    الكل (54 عطر)
+                </button>
+                <button onclick="filterByCategory('رجالي', this)" class="cat-btn bg-stone-100 hover:bg-stone-200 text-stone-700 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    عطور رجالية
+                </button>
+                <button onclick="filterByCategory('نسائي', this)" class="cat-btn bg-stone-100 hover:bg-stone-200 text-stone-700 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    عطور نسائية
+                </button>
+                <button onclick="filterByCategory('للجنسين', this)" class="cat-btn bg-stone-100 hover:bg-stone-200 text-stone-700 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    للجنسين ومخلطات
+                </button>
+                <button onclick="filterByCategory('oriental', this)" class="cat-btn bg-stone-100 hover:bg-stone-200 text-stone-700 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    شرقية وعود
+                </button>
+                <button onclick="filterByCategory('fresh', this)" class="cat-btn bg-stone-100 hover:bg-stone-200 text-stone-700 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition">
+                    منعشة وصيفية
+                </button>
+            </div>
+
+            <!-- عداد العطور المعروضة -->
+            <div class="flex items-center justify-between md:justify-end gap-3 text-xs sm:text-sm text-stone-600">
+                <span id="resultsCount" class="font-bold text-safaaBlack bg-stone-100 px-3 py-1.5 rounded-lg border border-stone-200">
+                    يعرض جميع العطور
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== شبكة عرض قناني العطور (Perfume Shelf Grid) ==================== -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <!-- رسالة في حال عدم وجود نتائج -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-stone-200 shadow-sm">
+            <div class="w-16 h-16 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-4 text-stone-400 text-2xl">
+                <i class="fa-solid fa-wine-bottle"></i>
+            </div>
+            <h3 class="text-xl font-bold text-safaaBlack mb-2">لم نجد عطراً يطابق بحثك تماماً</h3>
+            <p class="text-stone-500 text-sm mb-5">جرب البحث برقم العطر أو بكلمة أبسط مثل (عود، فانيليا، منعش، مليون)</p>
+            <button onclick="resetAllFilters()" class="bg-safaaBlack text-white px-6 py-2.5 rounded-xl text-sm font-bold hover:bg-stone-800 transition">
+                عرض كل العطور المرتبة
+            </button>
+        </div>
+
+        <!-- الشبكة الرئيسية -->
+        <div id="perfumesGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-5">
+            <!-- يتم توليد القناني هنا عبر الجافاسكربت -->
+        </div>
+    </main>
+
+    <!-- ==================== النافذة المنبثقة لتفاصيل العطر (Perfume Details Modal) ==================== -->
+    <div id="perfumeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event)">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200 modal-animate relative" onclick="event.stopPropagation()">
+            
+            <!-- زر الإغلاق -->
+            <button onclick="closePerfumeModal()" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-stone-100 hover:bg-red-50 hover:text-red-600 text-stone-600 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div id="modalContent" class="p-6 sm:p-8">
+                <!-- محتوى العطر يملأ ديناميكياً -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== التذييل ومعلومات المحل الكاملة (Footer) ==================== -->
+    <footer id="footer-contact" class="bg-safaaBlack text-white border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-right">
+                
+                <!-- الشعار والوصف -->
+                <div class="flex flex-col items-center md:items-start">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-14 h-14 rounded-full bg-white border-2 border-safaaGold flex items-center justify-center">
+                            <span class="font-serifLogo text-3xl font-bold text-safaaBlack">S</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-extrabold tracking-wider">SAFAA</h3>
+                            <p class="text-xs text-safaaGold">للعطور التركيب والزيتية الفاخرة</p>
+                        </div>
+                    </div>
+                    <p class="text-stone-400 text-sm leading-relaxed max-w-sm">
+                        نقدم لكم أجود أنواع الزيوت العطرية النقية والتركيبات العالمية والشرقية بتركيز عالٍ وثبات يدوم طويلاً.
+                    </p>
+                </div>
+
+                <!-- معلومات الموقع والاتصال -->
+                <div class="space-y-3">
+                    <h4 class="text-base font-bold text-safaaGold mb-2">تفضل بزيارتنا أو تواصل معنا</h4>
+                    <p class="text-sm text-stone-300 flex items-center justify-center md:justify-start gap-2.5">
+                        <i class="fa-solid fa-location-dot text-red-500 text-base"></i>
+                        <span>كربلاء - شارع الجمهورية مقابل مجمع الكوثر</span>
+                    </p>
+                    <p class="text-sm text-stone-300 flex items-center justify-center md:justify-start gap-2.5">
+                        <i class="fa-solid fa-phone text-emerald-400 text-base"></i>
+                        <a href="tel:07722258942" dir="ltr" class="hover:text-safaaGold transition font-bold">07722258942</a>
+                    </p>
+                </div>
+
+                <!-- حسابات التواصل الاجتماعي -->
+                <div class="flex flex-col items-center md:items-end gap-3">
+                    <h4 class="text-base font-bold text-safaaGold">تابعنا على منصات التواصل</h4>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <a href="https://wa.me/9647722258942" target="_blank" rel="noopener noreferrer"
+                           class="flex items-center gap-2 bg-emerald-600/20 hover:bg-emerald-600 border border-emerald-500/40 text-emerald-300 hover:text-white px-4 py-2 rounded-xl text-sm transition">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>واتساب</span>
+                        </a>
+                        <a href="https://instagram.com/s.993.a" target="_blank" rel="noopener noreferrer"
+                           class="flex items-center gap-2 bg-pink-600/20 hover:bg-pink-600 border border-pink-500/40 text-pink-300 hover:text-white px-4 py-2 rounded-xl text-sm transition">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span dir="ltr">s.993.a</span>
+                        </a>
+                        <div class="flex items-center gap-2 bg-blue-600/20 border border-blue-500/40 text-blue-300 px-4 py-2 rounded-xl text-sm">
+                            <i class="fa-brands fa-facebook"></i>
+                            <span>SAFAA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-800/80 mt-8 pt-6 text-center text-xs text-stone-500">
+                جميع الحقوق محفوظة لمتجر <span class="text-stone-300 font-bold">SAFAA للعطور</span> © 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== قاعدة بيانات العطور والمنطق البرمجي ==================== -->
+    <script>
+        /**
+         * قاعدة بيانات عطور SAFAA مرتبة حسب الأرقام الظاهرة على القناني في الصورة بدقة
+         * (من الرف الأول 1-18، الرف الثاني 19-36، الرف الثالث 37-55)
+         */
+        const perfumesData = [
+            // --- الرف الأول (1 - 18) ---
+            {
+                id: 1,
+                name: "مازولنا",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي زهري فخم",
+                liquidColor: "#D99B26",
+                topNotes: "الزعفران، الياسمين، البرغموت",
+                heartNotes: "خشب العنبر، الورد الدمشقي، الكراميل",
+                baseNotes: "خشب الأرز، المسك الأبيض، راتنج التنوب",
+                longevity: "عالي جداً (12+ ساعة)",
+                sillage: "قوي وفوّاح",
+                description: "عطر دافئ يجمع بين حلاوة الزعفران وفخامة العنبر، يمنحك حضوراً مميزاً وجاذبية لا تُنسى في المناسبات والأمسيات."
+            },
+            {
+                id: 2,
+                name: "مخلط العروسة",
+                gender: "نسائي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "مخلط شرقي ملكي",
+                liquidColor: "#4A2C11",
+                topNotes: "الورد الطائفي، الزعفران، الهيل",
+                heartNotes: "دهن العود المعتق، العنبر، الياسمين",
+                baseNotes: "المسك الملكي، خشب الصندل، الفانيليا",
+                longevity: "عالي جداً (ثبات استثنائي)",
+                sillage: "قوي جداً",
+                description: "تركيبة شرقية أصيلة مخصصة للمناسبات السعيدة والأعراس، تفوح بعبق الورد الطائفي والعود والمسك الفاخر."
+            },
+            {
+                id: 3,
+                name: "مخلط الأصيل",
+                gender: "رجالي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "مخلط عود وعنبر",
+                liquidColor: "#C87D18",
+                topNotes: "العود الهندي، الهيل، الفلفل الوردي",
+                heartNotes: "البخور، الجلد الفاخر، الورد",
+                baseNotes: "العنبر الداكن، الباتشولي، خشب الصندل",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر يعبر عن الأصالة العربية والوقار، يرتكز على العود الطبيعي والبخور الدافئ، مثالي للمجالس والمناسبات الرسمية."
+            },
+            {
+                id: 4,
+                name: "رشا",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري فاكهي ناعم",
+                liquidColor: "#F3E5AB",
+                topNotes: "الخوخ، زهر البرتقال، اليوسفي",
+                heartNotes: "الياسمين، الورد الأبيض، زنبق الوادي",
+                baseNotes: "المسك الأبيض، الفانيليا، خشب الصندل",
+                longevity: "جيد جداً",
+                sillage: "متوسط وناعم",
+                description: "عطر نسائي رقيق ومبهج يجمع بين انتعاش الفواكه ونعومة الأزهار البيضاء مع لمسة مسكية نظيفة."
+            },
+            {
+                id: 5,
+                name: "ايفوريا",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "شرقي زهري جذاب",
+                liquidColor: "#E8D5B7",
+                topNotes: "الرمان، البرسيمون، النوتات الخضراء",
+                heartNotes: "الأوركيد الأسود، زهرة اللوتس",
+                baseNotes: "خشب الماهوجني، العنبر، البنفسج، الكريمة",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "من أشهر العطور النسائية الساحرة والغامضة، يمزج الرمان المنعش مع الأوركيد الأسود والعنبر الدافئ."
+            },
+            {
+                id: 6,
+                name: "ليزر",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "أروماتيك منعش",
+                liquidColor: "#7A1C24",
+                topNotes: "الليمون، النعناع، التفاح الأخضر",
+                heartNotes: "الخزامى، إبرة الراعي، المريمية",
+                baseNotes: "خشب الأرز، نجيل الهند، المسك",
+                longevity: "جيد جداً",
+                sillage: "فوّاح ومنعش",
+                description: "عطر رجالي حيوي يمنحك طاقة وانتعاشاً فورياً بفضل مزيج الحمضيات والأعشاب العطرية النظيفة."
+            },
+            {
+                id: 7,
+                name: "يوجي",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "يومي",
+                categoryLabel: "خشبي سبايسي",
+                liquidColor: "#D48817",
+                topNotes: "البرغموت، الهيل، ورق البنفسج",
+                heartNotes: "جوزة الطيب، خشب الصندل، القهوة",
+                baseNotes: "العنبر، الفانيليا، خشب الأرز",
+                longevity: "عالي",
+                sillage: "متوسط إلى قوي",
+                description: "عطر أنيق وعصري يجمع بين الدفء الخشبي ولمسة التوابل الخفيفة، مناسب للعمل واللقاءات اليومية."
+            },
+            {
+                id: 8,
+                name: "دومنانت",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "مسائي",
+                categoryLabel: "جلدي خشبي فخم",
+                liquidColor: "#E5DFC5",
+                topNotes: "الجريب فروت، الفلفل الأسود، البرغموت",
+                heartNotes: "الجلد، اللافندر، الباتشولي",
+                baseNotes: "العنبر، التونكا، طحلب البلوط",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر ذو شخصية قيادية قوية، يبرز فيه عبير الجلد الفاخر مع التوابل الدافئة وقاعدة خشبية صلبة."
+            },
+            {
+                id: 9,
+                name: "بومب",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "زهري سويت متفجر",
+                liquidColor: "#E6C229",
+                topNotes: "الشاي، البرغموت، الأوسمانثوس",
+                heartNotes: "الأوركيد، الياسمين، الورد، الفريزيا",
+                baseNotes: "الباتشولي، المسك، الفانيليا",
+                longevity: "عالي",
+                sillage: "قوي جداً",
+                description: "باقة زهرية غنية ومشرقة ممزوجة بحلاوة الفانيليا والباتشولي، تترك أثراً ساحراً أينما ذهبتِ."
+            },
+            {
+                id: 10,
+                name: "امور امور",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "يومي",
+                categoryLabel: "فاكهي زهري رومانسي",
+                liquidColor: "#D97B29",
+                topNotes: "الكشمش الأسود، البرتقال، الجريب فروت",
+                heartNotes: "المشمش، الزنبق، الياسمين، الورد",
+                baseNotes: "الفانيليا، حبوب التونكا، المسك، العنبر",
+                longevity: "جيد جداً",
+                sillage: "متوسط إلى قوي",
+                description: "عطر الحب والرومانسية، يجمع بين انتعاش الفواكه الحمراء وحلاوة الفانيليا الدافئة بأسلوب شبابي جذاب."
+            },
+            {
+                id: 11,
+                name: "كابوتين",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري كلاسيكي أخضر",
+                liquidColor: "#6B1D2F",
+                topNotes: "زهر البرتقال، الخوخ، الكزبرة، اليوسفي",
+                heartNotes: "مسك الروم، الزنجبيل، الإيلنغ، الورد",
+                baseNotes: "خشب الصندل، المسك، العنبر، الكشمش",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر كلاسيكي أيقوني يتميز برائحة الأزهار البيضاء المنعشة مع لمسة عشبية خضراء تمنح شعوراً بالتميز."
+            },
+            {
+                id: 12,
+                name: "وشوشة",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "شرقي فانيليا ناعم",
+                liquidColor: "#E8B923",
+                topNotes: "التوت الأحمر، البرتقال المر، الفلفل الوردي",
+                heartNotes: "زهر البرتقال، مسك الروم، الياسمين",
+                baseNotes: "الفانيليا، الكشمير، العنبر، المسك",
+                longevity: "عالي",
+                sillage: "فوّاح",
+                description: "عطر أنثوي دافئ يهمس بالرقة والأناقة، يمزج التوت الأحمر والفانيليا مع لمسة بودرية مخملية."
+            },
+            {
+                id: 13,
+                name: "كلامور",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "مسائي",
+                categoryLabel: "زهري فخم",
+                liquidColor: "#C5C878",
+                topNotes: "الكمثرى، اليوسفي، البرغموت",
+                heartNotes: "الغاردينيا، الياسمين، زهر اللوتس",
+                baseNotes: "المسك، خشب الأرز، العنبر",
+                longevity: "جيد جداً",
+                sillage: "متوسط",
+                description: "عطر يعكس التألق والأنوثة الراقية بتركيبة متوازنة من الأزهار البيضاء والفواكه الناعمة."
+            },
+            {
+                id: 14,
+                name: "سكادا تاج",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "يومي",
+                categoryLabel: "فاكهي استوائي منعش",
+                liquidColor: "#F2EFE4",
+                topNotes: "المانجو، البرتقال الأحمر، النكتارين",
+                heartNotes: "توت العليق، تفاح النجمة، زنبق الماء",
+                baseNotes: "جوز الهند، المسك، خشب الصندل",
+                longevity: "جيد جداً",
+                sillage: "فوّاح ومبهج",
+                description: "عطر صيفي مبهج يفوح برائحة المانجو الاستوائية والتوت وجوز الهند، مثالي للأجواء الحارة والنهار."
+            },
+            {
+                id: 15,
+                name: "فزاع",
+                gender: "رجالي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي خشبي عربي",
+                liquidColor: "#F5F2E6",
+                topNotes: "البرغموت، اللافندر، الهيل",
+                heartNotes: "العود، البخور، خشب الأرز",
+                baseNotes: "العنبر، المسك، الجلد",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر مستوحى من الفروسية والأصالة الخليجية، يجمع بين انتعاش البدايات وفخامة العود والبخور في القاعدة."
+            },
+            {
+                id: 16,
+                name: "لابيدوز",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "مسائي",
+                categoryLabel: "شرقي أروماتيك كلاسيكي",
+                liquidColor: "#B84A14",
+                topNotes: "الأناناس، الخزامى، الشيح، البرغموت",
+                heartNotes: "العسل، البخور، الصنوبر، الورد",
+                baseNotes: "التبغ، الباتشولي، المسك، خشب الصندل",
+                longevity: "عالي جداً (أسطوري)",
+                sillage: "قوي جداً",
+                description: "عطر رجالي كلاسيكي جريء ومشهور بثباته الخارق، يمزج العسل والتبغ والبخور في تركيبة لا تخطئها الذاكرة."
+            },
+            {
+                id: 17,
+                name: "كلده",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي عنبري دافئ",
+                liquidColor: "#2E2522",
+                topNotes: "الزعفران، القرفة، جوزة الطيب",
+                heartNotes: "العود، العنبر، الورد",
+                baseNotes: "المسك، الفانيليا، خشب الصندل",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر شرقي عميق ومميز يجمع التوابل الدافئة مع العود والعنبر لمحبي الروائح الثقيلة والفخمة."
+            },
+            {
+                id: 18,
+                name: "فيرزاتشي رجالي",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "حمضيات أروماتيك منعش",
+                liquidColor: "#EAE6D7",
+                topNotes: "الليمون، البرغموت، النيرولي، ورد دي ماي",
+                heartNotes: "الصفير، خشب الأرز، المريمية، إبرة الراعي",
+                baseNotes: "حبوب التونكا، المسك، العنبر",
+                longevity: "جيد جداً",
+                sillage: "متوسط إلى قوي",
+                description: "عنوان الانتعاش والأناقة الإيطالية للرجل العصري، مثالي للصيف والدوام اليومي برائحته النظيفة والجذابة."
+            },
+
+            // --- الرف الثاني (19 - 36) ---
+            {
+                id: 19,
+                name: "فيرزاتشي نسائي",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري خشبي مسكي",
+                liquidColor: "#E8E2C8",
+                topNotes: "الجوافة، الكشمش الأسود، الليلك",
+                heartNotes: "الأوركيد، الياسمين، اللوتس",
+                baseNotes: "المسك، خشب الكشمير، نجيل الهند",
+                longevity: "جيد جداً",
+                sillage: "متوسط",
+                description: "عطر نسائي ناعم وأنيق يجمع بين انتعاش الفواكه ونقاء الأزهار البيضاء مع قاعدة مسكية دافئة."
+            },
+            {
+                id: 20,
+                name: "وان مليون",
+                gender: "رجالي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "خشبي سبايسي سويت",
+                liquidColor: "#D49B27",
+                topNotes: "اليوسفي الأحمر، الجريب فروت، النعناع",
+                heartNotes: "القرفة، الورد، التوابل",
+                baseNotes: "العنبر، الجلد، الأخشاب، الباتشولي الهندي",
+                longevity: "عالي جداً",
+                sillage: "قوي جداً",
+                description: "العطر الذهبي الأكثر شهرة وجاذبية، يمزج القرفة والعنبر والجلد في توليفة شبابية جريئة تلفت الأنظار."
+            },
+            {
+                id: 21,
+                name: "وان مان شو",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "يومي",
+                categoryLabel: "تشيبر خشبي كلاسيكي",
+                liquidColor: "#C7A336",
+                topNotes: "الريحان، البرغموت، الشيح، الورد",
+                heartNotes: "إبر الصنوبر، القرنفل، جوزة الطيب، الباتشولي",
+                baseNotes: "طحلب البلوط، الجلد، خشب الأرز، العنبر",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر رجالي أصيل بطابع عشبي وخشبي كلاسيكي يعبر عن الرجولة والثقة بالنفس."
+            },
+            {
+                id: 22,
+                name: "ليدي مليون",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "زهري فاكهي عسلي",
+                liquidColor: "#E0A938",
+                topNotes: "توت العليق، النيرولي، ليمون أمالفي",
+                heartNotes: "الياسمين، زهر البرتقال الأفريقي، الغاردينيا",
+                baseNotes: "العسل الأبيض، الباتشولي، العنبر",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر الفخامة والأنوثة الطاغية، يتألق بمزيج العسل الأبيض والياسمين وتوت العليق."
+            },
+            {
+                id: 23,
+                name: "ليدي",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري ناعم",
+                liquidColor: "#C92A3E",
+                topNotes: "الخوخ، البرغموت، الفريزيا",
+                heartNotes: "الورد الدمشقي، الياسمين، البنفسج",
+                baseNotes: "المسك، الفانيليا، خشب الصندل",
+                longevity: "جيد جداً",
+                sillage: "متوسط",
+                description: "عطر أنثوي رقيق يجمع بين عبير الورد الناعم ولمسة الفانيليا والمسك لإطلالة يومية ساحرة."
+            },
+            {
+                id: 24,
+                name: "شانيل 5",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "مسائي",
+                categoryLabel: "زهري ألدهيدي أيقوني",
+                liquidColor: "#E6D9A8",
+                topNotes: "الألدهيدات، الإيلنغ، النيرولي، البرغموت",
+                heartNotes: "السوسن، الياسمين، الورد، زنبق الوادي",
+                baseNotes: "خشب الصندل، الفانيليا، العنبر، الباتشولي",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "أسطورة العطور النسائية الكلاسيكية، رمز الرقي والأناقة الخالدة بتركيبته الزهرية البودرية الفاخرة."
+            },
+            {
+                id: 25,
+                name: "بلو شانيل",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "خشبي أروماتيك فخم",
+                liquidColor: "#F2EFE9",
+                topNotes: "الجريب فروت، الليمون، النعناع، الفلفل الوردي",
+                heartNotes: "الزنجبيل، جوزة الطيب، الياسمين",
+                baseNotes: "البخور، نجيل الهند، خشب الأرز، خشب الصندل",
+                longevity: "عالي",
+                sillage: "قوي ومتزن",
+                description: "العطر الرجالي الأول عالمياً لكل المناسبات، يجمع بين انتعاش الحمضيات وعمق الأخشاب والبخور."
+            },
+            {
+                id: 26,
+                name: "بولو بلو",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "مائي منعش",
+                liquidColor: "#EFECE6",
+                topNotes: "البطيخ، الخيار، اليوسفي",
+                heartNotes: "الريحان، المريمية، إبرة الراعي",
+                baseNotes: "المسك، الأخشاب، الجلد المدبوغ",
+                longevity: "جيد جداً",
+                sillage: "منعش وهادئ",
+                description: "نسيم صيفي بارد ومنعش، يمنحك إحساساً بالنظافة والحيوية طوال ساعات النهار الحارة."
+            },
+            {
+                id: 27,
+                name: "بلو اكسبلور",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "يومي",
+                categoryLabel: "خشبي أروماتيك",
+                liquidColor: "#F4F1EA",
+                topNotes: "البرغموت، الفلفل الوردي، المريمية",
+                heartNotes: "نجيل الهند من هايتي، الجلد",
+                baseNotes: "الأمبروكسان، ورق الباتشولي، خشب أكيغالا",
+                longevity: "عالي",
+                sillage: "فوّاح",
+                description: "عطر المغامرة والثقة، يتميز بنقاء البرغموت وعمق الأمبروكسان والأخشاب العطرية الفاخرة."
+            },
+            {
+                id: 28,
+                name: "اغراء",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي مسكي دافئ",
+                liquidColor: "#E8D574",
+                topNotes: "الزعفران، الورد، البرغموت",
+                heartNotes: "العنبر، الباتشولي، الياسمين",
+                baseNotes: "المسك، العود، الفانيليا",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "تركيبة شرقية آسرة تجمع بين دفء العنبر ونعومة المسك مع لمسة زعفران فاخرة."
+            },
+            {
+                id: 29,
+                name: "هوكو احمر",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "أروماتيك عشبي منعش",
+                liquidColor: "#EFE4A6",
+                topNotes: "التفاح الأخضر، النعناع، الخزامى، الجريب فروت",
+                heartNotes: "المريمية، إبرة الراعي، القرنفل، الياسمين",
+                baseNotes: "خشب التنوب، خشب الأرز، الباتشولي",
+                longevity: "جيد جداً",
+                sillage: "متوسط إلى قوي",
+                description: "عطر شبابي حيوي يفتتح بانتعاش التفاح الأخضر والنعناع ويستقر على قاعدة خشبية نظيفة."
+            },
+            {
+                id: 30,
+                name: "هوكو بوس",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "يومي",
+                categoryLabel: "خشبي سبايسي أنيق",
+                liquidColor: "#EFECE4",
+                topNotes: "التفاح، البرقوق، البرغموت، الليمون",
+                heartNotes: "القرفة، الماهوجني، القرنفل",
+                baseNotes: "الفانيليا، خشب الصندل، خشب الأرز، نجيل الهند",
+                longevity: "عالي",
+                sillage: "متوسط إلى قوي",
+                description: "عطر الرجل الأنيق والعملي، يمزج التفاح والقرفة مع الفانيليا والأخشاب الدافئة بتوازن مثالي."
+            },
+            {
+                id: 31,
+                name: "كاردينيا",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري أبيض كريمي",
+                liquidColor: "#5C1624",
+                topNotes: "الأوراق الخضراء، زهر البرتقال",
+                heartNotes: "زهرة الغاردينيا، مسك الروم، الياسمين",
+                baseNotes: "المسك الأبيض، خشب الصندل",
+                longevity: "عالي",
+                sillage: "فوّاح",
+                description: "عطر مخصص لعشاق الأزهار البيضاء الفاخرة، تفوح منه رائحة الغاردينيا الكريمية الساحرة."
+            },
+            {
+                id: 32,
+                name: "الخيال",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي بخوري فخم",
+                liquidColor: "#E8E2C8",
+                topNotes: "الهيل، الزعفران، البرغموت",
+                heartNotes: "العود، الورد، العنبر",
+                baseNotes: "المسك، خشب الصندل، الباتشولي",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر شرقي يأخذك إلى عالم من الفخامة بفضل تناغم الهيل والزعفران مع العود والمسك."
+            },
+            {
+                id: 33,
+                name: "الفارس",
+                gender: "رجالي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي خشبي قوي",
+                liquidColor: "#EFECE4",
+                topNotes: "البرغموت، الفلفل الأسود، الهيل",
+                heartNotes: "خشب الأرز، الجلد، البخور",
+                baseNotes: "العنبر، العود، المسك",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر رجالي شهم يعكس القوة والحضور، يمزج التوابل والأخشاب مع لمسة بخورية أصيلة."
+            },
+            {
+                id: 34,
+                name: "الوسام كريد سلفر",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "أروماتيك مائي فاخر",
+                liquidColor: "#F2EFE9",
+                topNotes: "البرغموت، اليوسفي",
+                heartNotes: "الشاي الأخضر، الكشمش الأسود",
+                baseNotes: "المسك، خشب الصندل، البيتيتغرين، الغلابانوم",
+                longevity: "عالي",
+                sillage: "فوّاح ومنعش",
+                description: "مزيج نقي وراقٍ من الشاي الأخضر والحمضيات الجبلية مع المسك، يمنحك إحساساً بالفخامة والنظافة."
+            },
+            {
+                id: 35,
+                name: "فاطمة",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "مسائي",
+                categoryLabel: "زهري شرقي فاخر",
+                liquidColor: "#E5D59B",
+                topNotes: "الليتشي، الراوند، البرغموت، جوزة الطيب",
+                heartNotes: "الورد التركي، الفاوانيا، المسك، الفانيليا",
+                baseNotes: "خشب الكشمير، البخور، خشب الأرز، نجيل الهند",
+                longevity: "عالي جداً",
+                sillage: "قوي جداً",
+                description: "تحفة عطرية نسائية مستوحاة من أرقى العطور العالمية، يسيطر عليها الورد التركي والليتشي مع المسك والفانيليا."
+            },
+            {
+                id: 36,
+                name: "حاتم",
+                gender: "رجالي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي سبايسي عربي",
+                liquidColor: "#D89A3C",
+                topNotes: "الليمون، البرغموت، المريمية، اللافندر",
+                heartNotes: "التوابل، الورد، الياسمين، خشب الأرز",
+                baseNotes: "العود، خشب الصندل، العنبر، المسك",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر عربي أصيل سمي على رمز الكرم، يجمع بين انتعاش البدايات ودفء العود والصندل والعنبر."
+            },
+
+            // --- الرف الثالث (37 - 55) ---
+            {
+                id: 37,
+                name: "رومانسي",
+                gender: "نسائي",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري رقيق",
+                liquidColor: "#EFECE6",
+                topNotes: "الورد، البابونج، الزنجبيل، الليمون",
+                heartNotes: "اللوتس، الزنبق، البنفسج",
+                baseNotes: "المسك الأبيض، الأخشاب، طحلب البلوط",
+                longevity: "جيد جداً",
+                sillage: "ناعم وجذاب",
+                description: "عطر هادئ ومليء بالمشاعر، يفوح برائحة الورد الطبيعي والزنبق مع لمسة مسك نظيفة."
+            },
+            {
+                id: 38,
+                name: "بلاك اوبيوم",
+                gender: "نسائي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "قهوة وفانيليا سويت",
+                liquidColor: "#D8963C",
+                topNotes: "الكمثرى، الفلفل الوردي، زهر البرتقال",
+                heartNotes: "القهوة، الياسمين، اللوز المر، عرق السوس",
+                baseNotes: "الفانيليا، الباتشولي، خشب الأرز، الكشمير",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر الإدمان والجاذبية المسائية، يمزج رائحة القهوة الغنية مع الفانيليا الدافئة والأزهار البيضاء."
+            },
+            {
+                id: 39,
+                name: "مونتي بلاك ليجند",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "فوجير أروماتيك أنيق",
+                liquidColor: "#EAE6DF",
+                topNotes: "الخزامى، الأناناس، البرغموت، لويزة الليمون",
+                heartNotes: "التفاح الأحمر، الفواكه المجففة، طحلب البلوط",
+                baseNotes: "حبوب التونكا، خشب الصندل",
+                longevity: "جيد جداً",
+                sillage: "متوسط إلى قوي",
+                description: "عطر رجالي كلاسيكي عصري يجمع بين انتعاش الأناناس والخزامى مع دفء التونكا والصندل."
+            },
+            {
+                id: 40,
+                name: "بلاك",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "مسائي",
+                categoryLabel: "خشبي عنبري غامض",
+                liquidColor: "#F2EFE9",
+                topNotes: "البرغموت، الفلفل الأسود، الهيل",
+                heartNotes: "خشب الأرز، البخور، الجلد",
+                baseNotes: "العنبر الأسود، المسك، الباتشولي",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر السهرات والغموض، يرتكز على الأخشاب الداكنة والعنبر والتوابل لمنحك هيبة خاصة."
+            },
+            {
+                id: 41,
+                name: "رويال",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "مسائي",
+                categoryLabel: "ملكي خشبي فخم",
+                liquidColor: "#EFECE4",
+                topNotes: "الأناناس، البرغموت، الكشمش الأسود، التفاح",
+                heartNotes: "خشب البتولا، الباتشولي، الياسمين",
+                baseNotes: "المسك، طحلب البلوط، الآمبرغريس، الفانيليا",
+                longevity: "عالي جداً",
+                sillage: "قوي جداً",
+                description: "عطر الملوك والتميز، يجمع بين انتعاش الأناناس المدخن وخشب البتولا والآمبرغريس الفاخر."
+            },
+            {
+                id: 42,
+                name: "هاواي",
+                gender: "للجنسين",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "استوائي فاكهي منعش",
+                liquidColor: "#F4F1E8",
+                topNotes: "الأناناس، البرتقال، الليمون",
+                heartNotes: "جوز الهند، زهور استوائية، البطيخ",
+                baseNotes: "المسك الأبيض، الفانيليا الخفيفة",
+                longevity: "جيد جداً",
+                sillage: "منعش",
+                description: "انتعاش الجزر الاستوائية في زجاجة، مثالي لأيام الصيف الحارة برائحته الفاكهية المبهجة."
+            },
+            {
+                id: 43,
+                name: "هافوك",
+                gender: "رجالي",
+                vibe: "woody",
+                occasion: "يومي",
+                categoryLabel: "أروماتيك سبايسي",
+                liquidColor: "#E8C65B",
+                topNotes: "البرغموت، الريحان، إكليل الجبل",
+                heartNotes: "القرنفل، القرفة، الياسمين",
+                baseNotes: "الجلد، طحلب البلوط، خشب الصندل، الباتشولي",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر رجالي كلاسيكي قوي يمزج الأعشاب العطرية والتوابل الدافئة مع قاعدة جلدية وخشبية متينة."
+            },
+            {
+                id: 45,
+                name: "ذهب",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي فانيليا وعود",
+                liquidColor: "#E5CE85",
+                topNotes: "الزعفران، البرغموت، الفلفل الوردي",
+                heartNotes: "الورد، العنبر، الكراميل",
+                baseNotes: "العود الناعم، الفانيليا، المسك الذهبي",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر يلمع فخامة كاسمه، يجمع بين حلاوة الفانيليا والكراميل مع نفحات شرقية من الزعفران والعود."
+            },
+            {
+                id: 46,
+                name: "رازقي",
+                gender: "للجنسين",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري عراقي أصيل (فل)",
+                liquidColor: "#E2A65B",
+                topNotes: "براعم الفل والياسمين الطازج",
+                heartNotes: "الرازقي العراقي الطبيعي، زهر البرتقال",
+                baseNotes: "المسك الأبيض الناعم",
+                longevity: "عالي",
+                sillage: "فوّاح ونقي",
+                description: "عبق الحدائق العراقية الأصيلة، زيت عطري مركز لورد الرازقي الفوّاح يمنحك شعوراً بالصفاء والبهجة."
+            },
+            {
+                id: 47,
+                name: "فل قداح",
+                gender: "للجنسين",
+                vibe: "floral",
+                occasion: "يومي",
+                categoryLabel: "زهري حمضي منعش",
+                liquidColor: "#DC9A5B",
+                topNotes: "زهر القداح (زهر البرتقال)، اليوسفي",
+                heartNotes: "الفل، الياسمين، النيرولي",
+                baseNotes: "المسك الأبيض، لمسة عنبر خفيفة",
+                longevity: "عالي",
+                sillage: "فوّاح",
+                description: "رائحة بساتين الحمضيات والقداح في الربيع، عطر يجمع بين النقاء والانتعاش والذكريات الجميلة."
+            },
+            {
+                id: 48,
+                name: "ميكمار",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي سويت فخم",
+                liquidColor: "#F2EFE9",
+                topNotes: "الزعفران، الياسمين",
+                heartNotes: "خشب العنبر، الآمبرغريس",
+                baseNotes: "راتنج التنوب، خشب الأرز، السكر المحروق",
+                longevity: "عالي جداً",
+                sillage: "قوي جداً",
+                description: "عطر فاخر ذو بصمة عطرية فريدة تجمع بين حلاوة العنبر والزعفران ونقاء الأخشاب العطرية."
+            },
+            {
+                id: 49,
+                name: "شيخ زايد",
+                gender: "رجالي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "ملكي عود وبخور",
+                liquidColor: "#3D261C",
+                topNotes: "العود الكمبودي، الزعفران، الهيل",
+                heartNotes: "البخور الملكي، الورد الدمشقي، العنبر",
+                baseNotes: "دهن العود، المسك، خشب الصندل",
+                longevity: "عالي جداً (استثنائي)",
+                sillage: "قوي جداً",
+                description: "عطر الهيبة والوقار العربي، تركيبة ملكية غنية بالعود والبخور والعنبر للمناسبات الكبرى."
+            },
+            {
+                id: 50,
+                name: "ابداع زايد",
+                gender: "للجنسين",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي عصري فخم",
+                liquidColor: "#E8C374",
+                topNotes: "البرغموت، التوت، الزعفران",
+                heartNotes: "الورد، الباتشولي، العنبر",
+                baseNotes: "العود الناعم، الفانيليا، المسك",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "مزيج متناغم يربط بين الحداثة والأصالة الشرقية، يجمع لمسة فاكهية خفيفة مع العود والعنبر."
+            },
+            {
+                id: 51,
+                name: "فيرزاتشي برايت كرستال",
+                gender: "نسائي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "زهري فاكهي منعش",
+                liquidColor: "#F2EFE9",
+                topNotes: "الرمان، اليوزو، النوتات المائية",
+                heartNotes: "الفاوانيا، الماغنوليا، زهرة اللوتس",
+                baseNotes: "المسك، الماهوجني، العنبر",
+                longevity: "جيد جداً",
+                sillage: "ناعم ومنعش",
+                description: "عطر الكريستال المشرق للأنثى الرقيقة، يجمع بين انتعاش الرمان والفاوانيا واللوتس بلمسة ناعمة."
+            },
+            {
+                id: 52,
+                name: "فيرزاتشي كرستال نوير",
+                gender: "نسائي",
+                vibe: "oriental",
+                occasion: "مسائي",
+                categoryLabel: "شرقي زهري كريمي",
+                liquidColor: "#F4F1EA",
+                topNotes: "الزنجبيل، الهيل، الفلفل",
+                heartNotes: "جوز الهند، الغاردينيا، زهر البرتقال، الفاوانيا",
+                baseNotes: "خشب الصندل، المسك، العنبر",
+                longevity: "عالي جداً",
+                sillage: "قوي",
+                description: "عطر السهرات الساحر والغامض، يتألق بمزيج جوز الهند الكريمي والغاردينيا والتوابل الدافئة."
+            },
+            {
+                id: 53,
+                name: "خمرة",
+                gender: "للجنسين",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "شرقي سبايسي فانيليا",
+                liquidColor: "#D89A3C",
+                topNotes: "القرفة، جوزة الطيب، البرغموت",
+                heartNotes: "التمر، البرالين، مسك الروم",
+                baseNotes: "الفانيليا، حبوب التونكا، البنزوين، المر، خشب العنبر",
+                longevity: "عالي جداً (فائق)",
+                sillage: "قوي جداً",
+                description: "أحد أكثر العطور طلباً وإعجاباً، يمزج القرفة والتمر والبرالين مع الفانيليا الدافئة برائحة آسرة لا تُقاوم."
+            },
+            {
+                id: 54,
+                name: "سكسي رجالي 212",
+                gender: "رجالي",
+                vibe: "sweet",
+                occasion: "مسائي",
+                categoryLabel: "شرقي فوجير جذاب",
+                liquidColor: "#E8C65B",
+                topNotes: "اليوسفي، البرغموت، النوتات الخضراء",
+                heartNotes: "الفلفل، الزهور، الهيل",
+                baseNotes: "الفانيليا، خشب الغاياك، خشب الصندل، المسك، العنبر",
+                longevity: "عالي",
+                sillage: "قوي",
+                description: "عطر الجاذبية المسائية للرجل، يجمع بين انتعاش الحمضيات ودفء الفانيليا والأخشاب المسكية."
+            },
+            {
+                id: 55,
+                name: "لاكوست",
+                gender: "رجالي",
+                vibe: "fresh",
+                occasion: "يومي",
+                categoryLabel: "خشبي أروماتيك رياضي",
+                liquidColor: "#EAE6D7",
+                topNotes: "الجريب فروت، إكليل الجبل، الهيل",
+                heartNotes: "الإيلنغ، مسك الروم",
+                baseNotes: "الجلد المدبوغ، خشب الأرز، نجيل الهند",
+                longevity: "جيد جداً",
+                sillage: "منعش وأنيق",
+                description: "عطر الأناقة الكاجوال والانتعاش اليومي، مثالي للجامعة والعمل والأجواء الصيفية بفضل نقائه وحيويته."
+            }
+        ];
+
+        // متغيرات الحالة الحالية للفلترة
+        let currentCategory = 'all';
+        let currentSearchQuery = '';
+        let advisorMatches = null; // لتخزين نتائج المرشح الذكي عند تفعيله
+
+        /**
+         * دالة إنشاء رسم SVG لقنينة عطر زجاجية كلاسيكية ذات غطاء كروي
+         * مطابقة لقناني محل SAFAA مع ملصق أسود يحمل الشعار والرقم واسم العطر
+         */
+        function createBottleSVG(perfume) {
+            return `
+            <svg class="bottle-svg w-32 h-44 sm:w-36 sm:h-48 mx-auto drop-shadow-md" viewBox="0 0 160 220" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <!-- تدرج الزجاج -->
+                    <linearGradient id="glassGrad-${perfume.id}" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+                        <stop offset="15%" stop-color="#E5E7EB" stop-opacity="0.35"/>
+                        <stop offset="85%" stop-color="#D1D5DB" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="#9CA3AF" stop-opacity="0.65"/>
+                    </linearGradient>
+                    <!-- تدرج الغطاء الكروي الزجاجي -->
+                    <radialGradient id="capGrad-${perfume.id}" cx="35%" cy="30%" r="65%">
+                        <stop offset="0%" stop-color="#FFFFFF"/>
+                        <stop offset="55%" stop-color="#E5E7EB"/>
+                        <stop offset="100%" stop-color="#9CA3AF"/>
+                    </radialGradient>
+                </defs>
+
+                <!-- الغطاء الكروي الزجاجي (كما في الصورة) -->
+                <circle cx="80" cy="24" r="17" fill="url(#capGrad-${perfume.id})" stroke="#B0B5BD" stroke-width="1.2"/>
+                <ellipse cx="74" cy="18" rx="5" ry="3" fill="#FFFFFF" opacity="0.85" transform="rotate(-25 74 18)"/>
+
+                <!-- عنق القنينة -->
+                <rect x="66" y="40" width="28" height="16" rx="2" fill="#E5E7EB" stroke="#B0B5BD" stroke-width="1"/>
+                <rect x="62" y="54" width="36" height="6" rx="2" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="1"/>
+
+                <!-- جسم القنينة الزجاجي -->
+                <rect x="30" y="60" width="100" height="148" rx="14" fill="url(#glassGrad-${perfume.id})" stroke="#B8BDC4" stroke-width="1.5"/>
+
+                <!-- السائل العطري داخل القنينة -->
+                <rect x="34" y="74" width="92" height="128" rx="10" fill="${perfume.liquidColor}" opacity="0.48"/>
+                <!-- سطح السائل -->
+                <ellipse cx="80" cy="74" rx="46" ry="3" fill="${perfume.liquidColor}" opacity="0.65"/>
+
+                <!-- قاعدة زجاجية سميكة في الأسفل -->
+                <path d="M32 196 Q80 202 128 196 L128 202 Q80 208 32 202 Z" fill="#FFFFFF" opacity="0.6"/>
+
+                <!-- الملصق الأسود الخاص بمحل SAFAA -->
+                <rect x="42" y="84" width="76" height="106" rx="6" fill="#141414" stroke="#C5A059" stroke-width="1"/>
+
+                <!-- دائرة الشعار الذهبية أعلى الملصق -->
+                <circle cx="80" cy="110" r="16" fill="none" stroke="#C5A059" stroke-width="1.2"/>
+                <text x="80" y="116" text-anchor="middle" font-family="Amiri, serif" font-weight="bold" font-size="22" fill="#FFFFFF">S</text>
+                <text x="80" y="123" text-anchor="middle" font-family="serif" font-size="4.5" letter-spacing="1" fill="#C5A059">SAFAA</text>
+
+                <!-- رقم العطر -->
+                <text x="80" y="137" text-anchor="middle" font-family="Tajawal, sans-serif" font-weight="bold" font-size="11" fill="#E5D1A4">#${perfume.id}</text>
+
+                <!-- شريط الاسم الأبيض المنحني أسفل الملصق (مطابق للصورة) -->
+                <rect x="47" y="144" width="66" height="36" rx="9" fill="#F9F8F6"/>
+                
+                <!-- اسم العطر داخل الشريط الأبيض -->
+                <text x="80" y="166" text-anchor="middle" font-family="Tajawal, sans-serif" font-weight="800" 
+                      font-size="${perfume.name.length > 14 ? '9.5' : perfume.name.length > 10 ? '11' : '13'}" fill="#141414">
+                    ${perfume.name}
+                </text>
+
+                <!-- لمعة زجاجية جانبية -->
+                <rect x="35" y="66" width="5" height="132" rx="2.5" fill="#FFFFFF" opacity="0.55"/>
+            </svg>
+            `;
+        }
+
+        /**
+         * دالة عرض بطاقات العطور في الشبكة
+         */
+        function renderPerfumes(list) {
+            const grid = document.getElementById('perfumesGrid');
+            const emptyState = document.getElementById('emptyState');
+            const resultsCount = document.getElementById('resultsCount');
+
+            grid.innerHTML = '';
+
+            if (list.length === 0) {
+                emptyState.classList.remove('hidden');
+                resultsCount.textContent = '0 عطر مطابق';
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            resultsCount.textContent = `يعرض ${list.length} عطر`;
+
+            list.forEach(perfume => {
+                // تحديد شارة الفئة (رجالي / نسائي / للجنسين)
+                let badgeStyle = 'bg-stone-100 text-stone-700';
+                if (perfume.gender === 'رجالي') badgeStyle = 'bg-slate-800 text-white';
+                else if (perfume.gender === 'نسائي') badgeStyle = 'bg-rose-50 text-rose-800 border border-rose-200';
+                else badgeStyle = 'bg-amber-50 text-amber-900 border border-amber-200';
+
+                // شارة التطابق إن وجدت من المرشح الذكي
+                const matchBadge = perfume.matchScore 
+                    ? `<span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">تطابق ${perfume.matchScore}%</span>` 
+                    : '';
+
+                const card = document.createElement('div');
+                card.className = 'perfume-card relative bg-white rounded-2xl p-3.5 sm:p-4 border border-stone-200/90 shadow-sm cursor-pointer flex flex-col justify-between group';
+                card.onclick = () => openPerfumeModal(perfume.id);
+
+                card.innerHTML = `
+                    <div>
+                        <!-- رقم العطر والفئة في الأعلى -->
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="inline-flex items-center justify-center bg-safaaBlack text-safaaGoldLight text-xs font-extrabold px-2.5 py-0.5 rounded-lg">
+                                رقم ${perfume.id}
+                            </span>
+                            <span class="text-[11px] font-bold px-2 py-0.5 rounded-md ${badgeStyle}">
+                                ${perfume.gender}
+                            </span>
+                        </div>
+                        ${matchBadge}
+
+                        <!-- رسم قنينة العطر -->
+                        <div class="my-1 py-1">
+                            ${createBottleSVG(perfume)}
+                        </div>
+                    </div>
+
+                    <!-- اسم العطر وتصنيفه المختصر -->
+                    <div class="text-center mt-2 pt-2.5 border-t border-stone-100">
+                        <h3 class="font-extrabold text-safaaBlack text-base sm:text-lg group-hover:text-amber-700 transition line-clamp-1">
+                            ${perfume.name}
+                        </h3>
+                        <p class="text-xs text-stone-500 mt-0.5 line-clamp-1">${perfume.categoryLabel}</p>
+                        
+                        <div class="mt-2.5 inline-flex items-center gap-1 text-[11px] font-bold text-safaaGold group-hover:underline">
+                            <span>اضغط للمكونات والتفاصيل</span>
+                            <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        /**
+         * تطبيق جميع الفلاتر (البحث النصي + التصنيف + المرشح الذكي)
+         */
+        function applyFilters() {
+            let filtered = [...perfumesData];
+
+            // إذا كان هناك ترشيح ذكي نشط
+            if (advisorMatches !== null) {
+                filtered = advisorMatches;
+            } else {
+                // فلتر التصنيف السريع
+                if (currentCategory !== 'all') {
+                    if (['رجالي', 'نسائي', 'للجنسين'].includes(currentCategory)) {
+                        filtered = filtered.filter(p => p.gender === currentCategory);
+                    } else {
+                        filtered = filtered.filter(p => p.vibe === currentCategory);
+                    }
+                }
+            }
+
+            // فلتر البحث النصي الفوري
+            if (currentSearchQuery.trim() !== '') {
+                const q = currentSearchQuery.trim().toLowerCase();
+                filtered = filtered.filter(p => {
+                    return (
+                        p.id.toString() === q ||
+                        `#${p.id}` === q ||
+                        p.name.toLowerCase().includes(q) ||
+                        p.categoryLabel.toLowerCase().includes(q) ||
+                        p.topNotes.toLowerCase().includes(q) ||
+                        p.heartNotes.toLowerCase().includes(q) ||
+                        p.baseNotes.toLowerCase().includes(q) ||
+                        p.description.toLowerCase().includes(q) ||
+                        p.gender.toLowerCase().includes(q)
+                    );
+                });
+            }
+
+            renderPerfumes(filtered);
+        }
+
+        // مستمع حدث الكتابة في شريط البحث
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            currentSearchQuery = e.target.value;
+            const clearBtn = document.getElementById('clearSearchBtn');
+            if (currentSearchQuery.length > 0) {
+                clearBtn.classList.remove('hidden');
+            } else {
+                clearBtn.classList.add('hidden');
+            }
+            advisorMatches = null; // إلغاء وضع المرشح عند البحث اليدوي
+            applyFilters();
+        });
+
+        function clearSearch() {
+            const input = document.getElementById('searchInput');
+            input.value = '';
+            currentSearchQuery = '';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+            applyFilters();
+        }
+
+        function filterByCategory(category, btnElement) {
+            currentCategory = category;
+            advisorMatches = null;
+
+            // تحديث شكل الأزرار
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.classList.remove('bg-safaaBlack', 'text-white');
+                btn.classList.add('bg-stone-100', 'text-stone-700');
+            });
+            if (btnElement) {
+                btnElement.classList.remove('bg-stone-100', 'text-stone-700');
+                btnElement.classList.add('bg-safaaBlack', 'text-white');
+            }
+
+            applyFilters();
+        }
+
+        function resetAllFilters() {
+            currentCategory = 'all';
+            currentSearchQuery = '';
+            advisorMatches = null;
+            document.getElementById('searchInput').value = '';
+            document.getElementById('clearSearchBtn').classList.add('hidden');
+
+            const firstTab = document.querySelector('.cat-btn');
+            filterByCategory('all', firstTab);
+        }
+
+        /**
+         * إظهار وإخفاء مرشح العطور الذكي
+         */
+        function toggleSmartAdvisor() {
+            const panel = document.getElementById('smartAdvisorPanel');
+            panel.classList.toggle('hidden');
+        }
+
+        /**
+         * تشغيل خوارزمية ترشيح العطور حسب المواصفات التي يختارها الزبون
+         */
+        function runSmartRecommendation() {
+            const gender = document.getElementById('advGender').value;
+            const vibe = document.getElementById('advVibe').value;
+            const occasion = document.getElementById('advOccasion').value;
+
+            const scored = perfumesData.map(p => {
+                let score = 50; // نقطة أساس
+                let matchedCriteria = 0;
+
+                if (gender === 'all' || p.gender === gender || (gender !== 'all' && p.gender === 'للجنسين')) {
+                    score += (p.gender === gender) ? 20 : 12;
+                    matchedCriteria++;
+                } else {
+                    score -= 30;
+                }
+
+                if (vibe === 'any' || p.vibe === vibe) {
+                    score += 20;
+                    matchedCriteria++;
+                }
+
+                if (occasion === 'any' || p.occasion === occasion) {
+                    score += 10;
+                    matchedCriteria++;
+                }
+
+                return { ...p, matchScore: Math.min(99, Math.max(60, score)), matchedCriteria };
+            });
+
+            // تصفية وترتيب العطور الأعلى تطابقاً
+            const bestMatches = scored
+                .filter(p => (gender === 'all' || p.gender === gender || p.gender === 'للجنسين'))
+                .filter(p => (vibe === 'any' || p.vibe === vibe))
+                .filter(p => (occasion === 'any' || p.occasion === occasion))
+                .sort((a, b) => b.matchScore - a.matchScore);
+
+            // إذا كانت الشروط دقيقة جداً ولم تُرجع نتائج كافية، نعرض أقرب النتائج
+            advisorMatches = bestMatches.length > 0 
+                ? bestMatches 
+                : scored.sort((a, b) => b.matchScore - a.matchScore).slice(0, 8);
+
+            // تمرير الصفحة بسلاسة إلى النتائج
+            renderPerfumes(advisorMatches);
+            document.getElementById('resultsCount').textContent = `رشّحنا لك ${advisorMatches.length} عطر مناسب لذوقك`;
+            document.getElementById('perfumesGrid').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        /**
+         * فتح النافذة المنبثقة بتفاصيل العطر الكاملة والهرم العطري
+         */
+        function openPerfumeModal(id) {
+            const p = perfumesData.find(item => item.id === id);
+            if (!p) return;
+
+            const modal = document.getElementById('perfumeModal');
+            const content = document.getElementById('modalContent');
+
+            // تجهيز رسالة واتساب جاهزة للطلب
+            const whatsappMsg = encodeURIComponent(`مرحباً محل SAFAA للعطور 🌹\nأرغب بالاستفسار أو طلب العطر:\n- الاسم: ${p.name}\n- الرقم على الرف: (${p.id})`);
+            const whatsappUrl = `https://wa.me/9647722258942?text=${whatsappMsg}`;
+
+            content.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    
+                    <!-- العمود الأيمن: صورة القنينة والمعلومات الأساسية -->
+                    <div class="md:col-span-5 bg-safaaCream rounded-2xl p-5 border border-stone-200/80 text-center flex flex-col items-center justify-center">
+                        <span class="bg-safaaBlack text-safaaGoldLight text-xs font-extrabold px-3.5 py-1 rounded-full mb-3">
+                            رقم القنينة على الرف: #${p.id}
+                        </span>
+                        ${createBottleSVG(p)}
+                        <div class="mt-3 flex flex-wrap justify-center gap-1.5">
+                            <span class="bg-white border border-stone-200 text-safaaBlack text-xs font-bold px-3 py-1 rounded-lg">${p.gender}</span>
+                            <span class="bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold px-3 py-1 rounded-lg">${p.categoryLabel}</span>
+                        </div>
+                    </div>
+
+                    <!-- العمود الأيسر: التفاصيل والهرم العطري -->
+                    <div class="md:col-span-7 space-y-4">
+                        <div>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-safaaBlack">${p.name}</h2>
+                            <p class="text-stone-600 text-sm sm:text-base mt-2 leading-relaxed">
+                                ${p.description}
+                            </p>
+                        </div>
+
+                        <!-- الهرم العطري (المكونات) -->
+                        <div class="bg-stone-50 rounded-2xl p-4 border border-stone-200/80 space-y-3">
+                            <h4 class="text-sm font-extrabold text-safaaBlack flex items-center gap-2 border-b border-stone-200 pb-2">
+                                <i class="fa-solid fa-layer-group text-safaaGold"></i>
+                                <span>الهرم العطري ومكونات العطر</span>
+                            </h4>
+
+                            <div class="flex items-start gap-2.5 text-xs sm:text-sm">
+                                <span class="bg-amber-100 text-amber-900 font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">إفتتاحية العطر</span>
+                                <span class="text-stone-700 font-medium">${p.topNotes}</span>
+                            </div>
+
+                            <div class="flex items-start gap-2.5 text-xs sm:text-sm">
+                                <span class="bg-rose-100 text-rose-900 font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">قلب العطر</span>
+                                <span class="text-stone-700 font-medium">${p.heartNotes}</span>
+                            </div>
+
+                            <div class="flex items-start gap-2.5 text-xs sm:text-sm">
+                                <span class="bg-stone-200 text-stone-900 font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">قاعدة العطر</span>
+                                <span class="text-stone-700 font-medium">${p.baseNotes}</span>
+                            </div>
+                        </div>
+
+                        <!-- مواصفات الأداء -->
+                        <div class="grid grid-cols-2 gap-3 text-xs">
+                            <div class="bg-white border border-stone-200 rounded-xl p-3">
+                                <span class="text-stone-400 block mb-0.5">درجة الثبات</span>
+                                <span class="font-bold text-safaaBlack flex items-center gap-1.5">
+                                    <i class="fa-solid fa-clock text-safaaGold"></i> ${p.longevity}
+                                </span>
+                            </div>
+                            <div class="bg-white border border-stone-200 rounded-xl p-3">
+                                <span class="text-stone-400 block mb-0.5">قوة الفوحان</span>
+                                <span class="font-bold text-safaaBlack flex items-center gap-1.5">
+                                    <i class="fa-solid fa-wind text-safaaGold"></i> ${p.sillage}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- زر الطلب المباشر عبر واتساب -->
+                        <div class="pt-2">
+                            <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer"
+                               class="w-full flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-lg transition transform hover:scale-[1.02] text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>اطلب عطر "${p.name}" (#${p.id}) عبر واتساب</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePerfumeModal() {
+            const modal = document.getElementById('perfumeModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function closeModalOnBackdrop(event) {
+            if (event.target.id === 'perfumeModal') {
+                closePerfumeModal();
+            }
+        }
+
+        // إغلاق النافذة بزر Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closePerfumeModal();
+        });
+
+        // التشغيل الأولي عند تحميل الصفحة
+        window.onload = function() {
+            renderPerfumes(perfumesData);
+        };
+    </script>
+</body>
+</html>
+```
